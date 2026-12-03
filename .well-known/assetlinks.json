@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "br.com.colonialesporteclube.app",
+      "sha256_cert_fingerprints": [
+        "70:DD:8A:31:E5:D9:AE:26:B2:0D:4B:B1:5C:23:BD:74:DC:3C:91:C8:B7:FA:4A:6D:BE:5B:E1:63:59:5B:5B:9B"
+      ]
+    }
+  }
+]
