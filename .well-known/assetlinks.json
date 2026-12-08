@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "br.com.colonialesporteclube.app",
       "sha256_cert_fingerprints": [
-        "70:DD:8A:31:E5:D9:AE:26:B2:0D:4B:B1:5C:23:BD:74:DC:3C:91:C8:B7:FA:4A:6D:BE:5B:E1:63:59:5B:5B:9B"
+        "70:DD:8A:31:E5:D9:AE:26:B2:0D:4B:B1:5C:23:BD:74:DC:3C:91:C8:B7:FA:4A:6D:BE:5B:E1:63:59:5B:5B:9B",
+        "67:2B:6B:B1:8E:F5:F2:A7:A6:73:33:00:B7:70:6F:28:E6:C1:81:30:38:84:84:9D:EC:D3:63:DE:05:F7:83:F3"
       ]
     }
   }
